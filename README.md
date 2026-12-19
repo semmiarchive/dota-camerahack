@@ -9,8 +9,7 @@
 
 Без приложения: <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/70da8a26-43de-4bfe-ae42-3bae47b254a6" />
 
-С приложением <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/0c3fdcbe-733d-4339-acf3-439319a00546" />
-
+С приложением <img width="2557" height="1437" alt="image" src="https://github.com/user-attachments/assets/521500db-23e2-42b5-8ee4-d03983662b44" />
 
 ## Возможности
 
