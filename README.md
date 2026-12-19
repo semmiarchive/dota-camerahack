@@ -1,9 +1,16 @@
-# Camera-hack
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/d965436d-3e94-49af-81a1-846d4caba3f1" /># Camera-hack
 
 Утилита для dota 2: меняет дальность камеры, Написана на Rust.
 
 > ## ⚠️ Это полный вайбкод
 > Весь код приложения написан нейросетью по текстовым запросам. Человек код не писал и не ревьюил построчно. Сборка и поведение проверялись только запусками на реальной игре, формальных тестов нет. Баги, неожиданное поведение и поломки после обновлений игры вполне ожидаемы. Используйте на свой страх и риск.
+
+## Предосмотр
+
+Без приложения: <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/70da8a26-43de-4bfe-ae42-3bae47b254a6" />
+
+С приложением <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/0c3fdcbe-733d-4339-acf3-439319a00546" />
+
 
 ## Возможности
 
