@@ -1,4 +1,4 @@
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/d965436d-3e94-49af-81a1-846d4caba3f1" /># Camera-hack
+## Camera-hack
 
 Утилита для dota 2: меняет дальность камеры, Написана на Rust.
 
